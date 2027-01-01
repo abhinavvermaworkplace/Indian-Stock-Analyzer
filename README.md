@@ -1,6 +1,6 @@
 # Indian Stock Analyzer API (NSE/BSE)
 
-A local, production-grade **Java 17+ / Spring Boot 3.4** REST API microservice for on-demand technical analysis, volatility-adjusted risk management, and confluence-based trade signals on Indian equities (`.NS` / `.BO`) using free Yahoo Finance candlestick data and **ta4j 0.18**.
+A production-grade **Java 21 / Spring Boot 3.4** REST API microservice for on-demand technical analysis, volatility-adjusted risk management, and confluence-based trade signals on Indian equities (`.NS` / `.BO`) using free Yahoo Finance candlestick data and **ta4j 0.18**.
 
 ## Folder Structure
 
