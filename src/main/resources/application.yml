@@ -1,0 +1,39 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: indian-stock-analyzer
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+stock-analyzer:
+  security:
+    api-key: ${API_KEY:}
+  yahoo:
+    primary-base-url: https://query1.finance.yahoo.com
+    fallback-base-url: https://query2.finance.yahoo.com
+    user-agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+    connect-timeout-ms: 5000
+    read-timeout-ms: 10000
+    daily-range: 1y
+    intraday-range: 5d
+    default-intraday-interval: 15m
+    daily-cache-ttl-seconds: 300
+    intraday-cache-ttl-seconds: 60
+  risk:
+    atr-stop-loss-multiplier: 1.5
+    primary-risk-reward: 2.0
+    secondary-risk-reward: 3.0
+    high-volatility-atr-pct: 4.0
+    volume-spike-threshold: 1.5
+    rsi-overbought: 70.0
+    rsi-oversold: 30.0
+    rsi-extreme-overbought: 78.0
+
+logging:
+  level:
+    com.stockanalyzer: INFO
+    org.springframework.web: WARN
